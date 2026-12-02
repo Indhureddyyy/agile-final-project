@@ -1,6 +1,6 @@
 ---
 name: User Story
-about: Create a user story
+about: Create a user story for the product catalog
 title: ''
 labels: ''
 assignees: ''
@@ -12,7 +12,7 @@ assignees: ''
 
 ### Acceptance Criteria
 ```gherkin
-Given [context]
-When [action]
-Then [outcome]
+Given [some context]
+When [certain action is taken]
+Then [the outcome of action is observed]
 ```
